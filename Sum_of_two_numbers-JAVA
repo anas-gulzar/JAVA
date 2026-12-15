@@ -1,1 +1,13 @@
+import java.util.*;
 
+public class JavaBasics {
+    void main(){
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter First Value : ");
+        int a = sc.nextInt();
+        System.out.print("Enter Second Value : ");
+        int b = sc.nextInt();
+
+        System.out.print("Your Sum is : " + (a+b));
+    }
+}
