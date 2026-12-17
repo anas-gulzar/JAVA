@@ -1,0 +1,22 @@
+import java.util.*;
+
+public class JavaBasics {
+    void main(){
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter First Value : ");
+        int a = sc.nextInt();
+
+        System.out.print("Enter Second Value : ");
+        int b = sc.nextInt();
+
+        int diff = ( b - a );
+
+        if( diff < 0 ){
+            diff = -(diff);
+    }
+
+    System.out.print("Difference Between a & b : " + diff );
+
+   }
+}
