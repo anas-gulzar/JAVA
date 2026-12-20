@@ -1,1 +1,31 @@
+import java.util.*;
 
+public class JavaBasics {
+    public static void main(){
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter First Value : ");
+
+        if (!sc.hasNextInt()) {
+            System.out.println("Invalid input. Please enter a numeric value.");
+            sc.close();
+            return;
+        }
+        
+        int a = sc.nextInt();
+
+        System.out.print("Enter Second Value : ");
+        int b = sc.nextInt();
+
+        System.out.print("Enter Third Value : ");
+        int c = sc.nextInt();
+
+        if((a>=b) && (a>=c)){
+            System.out.print("Largest Number is : " + a);
+        }else if(b>c){
+            System.out.print("Largest Number is : " + b);
+        }else{
+            System.out.print("Largest Number is : " + c);
+        }
+    }
+}
