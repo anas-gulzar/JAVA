@@ -1,1 +1,41 @@
+import java.util.*;
 
+public class JavaBasics {
+    public static void main(){
+       Scanner sc = new Scanner(System.in);
+
+       System.out.print("Enter First Number : ");
+
+       if(!sc.hasNextInt()){
+        System.out.print("Invalid Input! Please Enter a Numeric Value.");
+        sc.close();
+       }
+
+       int num1 = sc.nextInt();
+
+       System.out.print("Enter Operator : ");
+       int operator = sc.next().charAt(0);
+
+       System.out.print("Enter Second Number : ");
+       int num2 = sc.nextInt();
+
+       switch(operator){
+        case '+' : System.out.print((num1 + num2));
+        break;
+
+        case '-' : System.out.print((num1 - num2));
+        break;
+
+        case '*' : System.out.print((num1 * num2));
+        break;
+
+        case '/' : System.out.print((num1/num2));
+        break;
+
+        case '%' : System.out.print((num1%num2));
+        break;
+
+        default : System.out.print("Enter a Valid Operator");
+       };
+    }
+}
