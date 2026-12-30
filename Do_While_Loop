@@ -1,1 +1,24 @@
+import java.util.*;
 
+public class JavaBasics {
+    public static void main(){
+       Scanner sc = new Scanner(System.in);
+
+       System.out.print("Enter a number : ");
+
+       if(!sc.hasNextInt()){
+        System.out.print("Invalid Input! Please Enter a Numeric Value.");
+        sc.close();
+       }
+
+       int num = sc.nextInt();
+       int table = 0;
+       int i = 2;
+
+       do{
+        System.out.println("hello world!");
+        i++;
+       }while(i<=3);
+       
+    }
+}
